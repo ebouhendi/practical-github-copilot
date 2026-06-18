@@ -28,6 +28,12 @@ export default function Sidebar({ tab, setTab, book, onReset }: Props) {
       {book && (
         <div className="dd-sidebar-book">
           <p className="dd-sidebar-section-label">Current Book</p>
+          <img
+            className="dd-sidebar-cover"
+            src={book.coverUrl}
+            alt={book.title}
+            onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none'; }}
+          />
           <p className="dd-sidebar-book-title">{book.title}</p>
           <p className="dd-sidebar-book-author">{book.author}</p>
           <button className="dd-sidebar-new-btn" onClick={onReset}>+ New Book</button>

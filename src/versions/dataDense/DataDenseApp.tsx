@@ -11,7 +11,7 @@ import CalendarDashboard from './components/CalendarDashboard';
 import './dataDense.css';
 
 type Tab = 'input' | 'lessons' | 'calendar';
-interface Props { onBack: () => void; }
+interface Props { onBack?: () => void; }
 
 export default function DataDenseApp({ onBack }: Props) {
   const [tab, setTab] = useState<Tab>('input');

@@ -1,12 +1,11 @@
 import type { Book } from '../../../types';
 
-interface Props { book: Book | null; onBack: () => void; }
+interface Props { book: Book | null; onBack?: () => void; }
 
-export default function AppHeader({ book, onBack }: Props) {
+export default function AppHeader({ book }: Props) {
   return (
     <header className="dd-header">
       <div className="dd-header-left">
-        <button className="dd-back-btn" onClick={onBack}>← Versions</button>
         <span className="dd-header-logo">📚 BookLens</span>
         {book && (
           <span className="dd-header-breadcrumb">

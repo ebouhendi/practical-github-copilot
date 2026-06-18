@@ -62,6 +62,12 @@ export default function StatsPanel({ book, lessons, entries, completed }: Props)
       {book && (
         <div className="dd-stat-block dd-book-meta-mini">
           <p className="dd-stat-label">Book</p>
+          <img
+            className="dd-stats-cover"
+            src={book.coverUrl}
+            alt={book.title}
+            onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none'; }}
+          />
           <p className="dd-stat-book-title">{book.title}</p>
           <p className="dd-stat-book-author">{book.author}</p>
         </div>

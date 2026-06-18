@@ -85,6 +85,14 @@
   border: 1px solid var(--dd-border);
 }
 .dd-sidebar-section-label { font-size: 0.65rem; color: var(--dd-text3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+.dd-sidebar-cover {
+  display: block;
+  width: 60px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  margin-bottom: 8px;
+}
 .dd-sidebar-book-title { font-size: 0.8rem; font-weight: 600; color: var(--dd-text1); margin-bottom: 2px; }
 .dd-sidebar-book-author { font-size: 0.75rem; color: var(--dd-text2); margin-bottom: 10px; }
 .dd-sidebar-new-btn {
@@ -320,6 +328,14 @@
 .dd-diff-row-count { font-size: 0.65rem; color: var(--dd-text3); width: 12px; text-align: right; }
 
 .dd-book-meta-mini { border-top: 1px solid var(--dd-border); padding-top: 12px; }
+.dd-stats-cover {
+  display: block;
+  width: 90px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  margin: 8px 0;
+}
 .dd-stat-book-title { font-size: 0.8rem; font-weight: 600; color: var(--dd-text1); margin-top: 4px; }
 .dd-stat-book-author { font-size: 0.75rem; color: var(--dd-text2); }
 
